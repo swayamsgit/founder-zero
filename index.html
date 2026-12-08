@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Founder Zero: your AI CEO</title>
+<meta name="description" content="Founder Zero is an AI chief executive for first-time founders: pitch decks, strategy, stress tests, runway planning and a 30-day operating plan.">
+<link rel="canonical" href="https://founder-zero.pages.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Founder Zero">
+<meta property="og:url" content="https://founder-zero.pages.dev/">
+<meta property="og:title" content="Founder Zero: your AI CEO for first-time founders">
+<meta property="og:description" content="Pitch decks, stress tests, investor grilling, numbers and a 30-day plan for first-time founders. Free, no signup.">
+<meta property="og:image" content="https://founder-zero.pages.dev/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Founder Zero, your AI CEO for first-time founders">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Founder Zero: your AI CEO for first-time founders">
+<meta name="twitter:description" content="Pitch decks, stress tests, investor grilling, numbers and a 30-day plan. Free, no signup.">
+<meta name="twitter:image" content="https://founder-zero.pages.dev/og.png">
+<meta name="theme-color" content="#f4efe4">
+<meta name="color-scheme" content="light">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Founder Zero","applicationCategory":"BusinessApplication","operatingSystem":"Any","description":"An AI chief executive for first-time founders: pitch decks, stress tests, investor simulation, runway and a 30-day plan.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://founder-zero.pages.dev/"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <svg class="helm-mark" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="none" stroke="currentColor" stroke-width="7"/><circle cx="50" cy="50" r="9" fill="currentColor"/><g stroke="currentColor" stroke-width="7" stroke-linecap="round"><line x1="50" y1="2" x2="50" y2="20"/><line x1="50" y1="80" x2="50" y2="98"/><line x1="2" y1="50" x2="20" y2="50"/><line x1="80" y1="50" x2="98" y2="50"/><line x1="16" y1="16" x2="28" y2="28"/><line x1="72" y1="72" x2="84" y2="84"/><line x1="84" y1="16" x2="72" y2="28"/><line x1="28" y1="72" x2="16" y2="84"/></g></svg>
+    <div class="brand-text">
+      <span class="brand-name" id="brandName">Founder Zero</span>
+      <span class="brand-sub" id="brandSub"></span>
+    </div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button class="tab" data-view="venture">Venture</button>
+    <button class="tab" data-view="boardroom">Boardroom</button>
+    <button class="tab" data-view="deck">Pitch Deck</button>
+    <button class="tab" data-view="stress">Stress Test</button>
+    <button class="tab" data-view="grill">Investor Grill</button>
+    <button class="tab" data-view="numbers">Numbers</button>
+    <button class="tab" data-view="runway">Runway</button>
+    <button class="tab" data-view="plan">30-Day Plan</button>
+    <button class="tab" data-view="arsenal">Arsenal</button>
+  </nav>
+  <div class="venture-chip" id="ventureChip" title="Current venture"></div>
+</header>
+
+<main id="main">
+
+  <!-- ============ VENTURE (intake) ============ -->
+  <section class="view" id="view-venture">
+    <div class="view-head">
+      <p class="kicker">Step one</p>
+      <h1>Brief your CEO.</h1>
+      <p class="lede">A chief executive is only as good as the briefing. Brief yours on what you are building and what you are working with. Everything else on this site is computed from this page.</p>
+    </div>
+    <div class="intake-grid">
+      <form id="intakeForm" class="panel intake-form" autocomplete="off">
+        <label>Venture name
+          <input name="name" type="text" placeholder="e.g. HostelEats" maxlength="60">
+        </label>
+        <label>One-liner
+          <input name="oneliner" type="text" placeholder="What it does, in one sentence" maxlength="140">
+        </label>
+        <label>The problem
+          <textarea name="problem" rows="3" placeholder="Who hurts, how, and how often?"></textarea>
+        </label>
+        <label>Who pays
+          <input name="customer" type="text" placeholder="Your target customer, specifically">
+        </label>
+        <div class="field-row">
+          <label>Stage
+            <select name="stage">
+              <option value="idea">Just an idea</option>
+              <option value="validating">Validating with users</option>
+              <option value="building">Building the MVP</option>
+              <option value="launched">Launched, finding traction</option>
+              <option value="revenue">Early revenue</option>
+            </select>
+          </label>
+          <label>Hours you can give, per week
+            <input name="hours" type="number" min="1" max="100" placeholder="10">
+          </label>
+        </div>
+        <div class="field-row">
+          <label>Monthly budget (₹)
+            <input name="budget" type="number" min="0" placeholder="2000">
+          </label>
+          <label>Savings you can burn (₹)
+            <input name="savings" type="number" min="0" placeholder="15000">
+          </label>
+        </div>
+        <label>What keeps you up at night
+          <textarea name="worry" rows="2" placeholder="The one thing most likely to kill this"></textarea>
+        </label>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-gold">Save briefing</button>
+          <button type="button" class="btn btn-ghost" id="sampleBtn">Load a sample venture</button>
+          <button type="button" class="btn btn-ghost" id="exportBtn">Export everything</button>
+        </div>
+      </form>
+      <aside class="panel intake-side">
+        <h3 id="sideHead">What your CEO does with this</h3>
+        <ul class="side-list">
+          <li><strong>Boardroom</strong>, a CEO on call. Bring problems, leave with decisions.</li>
+          <li><strong>Pitch Deck</strong>, a designed investor deck you can present, edit and export.</li>
+          <li><strong>Stress Test</strong>, paste any plan, get it torn down and rebuilt.</li>
+          <li><strong>Runway</strong>, the honest maths of how long you can survive.</li>
+          <li><strong>30-Day Plan</strong>, this month, week by week, day by day.</li>
+          <li><strong>Arsenal</strong>, every free tool a zero-budget founder needs.</li>
+        </ul>
+        <div class="progress" id="progressList"></div>
+        <p class="side-note" id="profileSummary"></p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ BOARDROOM (chat) ============ -->
+  <section class="view" id="view-boardroom">
+    <div class="view-head">
+      <p class="kicker">The corner office</p>
+      <h1>Boardroom.</h1>
+      <p class="lede">Bring the messy problem. Leave with a decision, a plan, and the first three moves. Your CEO knows the briefing, no need to repeat yourself.</p>
+    </div>
+    <div class="boardroom-wrap panel">
+      <div class="chat-log" id="chatLog"></div>
+      <div class="quick-row" id="quickRow">
+        <button class="chip" data-q="Give me solutions: I don't know how to get my first ten customers.">First ten customers</button>
+        <button class="chip" data-q="Fix this: I keep building features instead of talking to users. What's the correction?">I over-build, under-sell</button>
+        <button class="chip" data-q="My co-founder and I disagree on what to build first. How do we settle it this week?">Co-founder deadlock</button>
+        <button class="chip" data-q="What should I do this week, concretely? Give me the schedule.">This week, concretely</button>
+        <button class="chip" data-q="How do I make ends meet while building this? Be specific about money.">Make ends meet</button>
+      </div>
+      <form class="chat-input-row" id="chatForm">
+        <input id="chatInput" type="text" placeholder="Ask your CEO anything…" autocomplete="off">
+        <button type="submit" class="btn btn-gold" id="chatSend">Ask</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ PITCH DECK ============ -->
+  <section class="view" id="view-deck">
+    <div class="view-head">
+      <p class="kicker">Investor-ready</p>
+      <h1>Pitch deck.</h1>
+      <p class="lede">Designed 16:9 slides, written from your briefing. Click any text on a slide to edit it, pick a theme, then present full screen or download it as PDF, PowerPoint or HTML.</p>
+    </div>
+    <div class="deck-toolbar">
+      <button class="btn btn-gold" id="genDeckBtn">Generate deck</button>
+      <button class="btn btn-ghost" id="presentBtn">Present</button>
+      <button class="btn btn-ghost" id="printBtn">Download PDF</button>
+      <button class="btn btn-ghost" id="pptxBtn">Download PowerPoint</button>
+      <button class="btn btn-ghost" id="htmlBtn">Download HTML</button>
+      <span class="deck-status" id="deckStatus"></span>
+    </div>
+    <div id="deckStudio"></div>
+  </section>
+
+  <!-- ============ STRESS TEST ============ -->
+  <section class="view" id="view-stress">
+    <div class="view-head">
+      <p class="kicker">Fix errors</p>
+      <h1>Stress test.</h1>
+      <p class="lede">Paste your pitch, plan, or strategy. Your CEO reads it the way a sceptical investor would, then hands you the rebuilt version.</p>
+    </div>
+    <div class="stress-grid">
+      <div class="panel">
+        <textarea id="stressInput" rows="10" placeholder="Paste your pitch, idea description, or plan here…"></textarea>
+        <div class="form-actions">
+          <button class="btn btn-gold" id="stressBtn">Tear it down</button>
+        </div>
+      </div>
+      <div class="stress-out" id="stressOut"></div>
+    </div>
+  </section>
+
+
+  <!-- ============ INVESTOR GRILL ============ -->
+  <section class="view" id="view-grill">
+    <div class="view-head">
+      <p class="kicker">Practice the room</p>
+      <h1>Investor grill.</h1>
+      <p class="lede">Five hard questions an investor will ask about your venture. Answer each one. Your CEO scores the answer and tells you what to say instead.</p>
+    </div>
+    <div class="deck-toolbar">
+      <button class="btn btn-gold" id="grillBtn">Start the grilling</button>
+      <span class="deck-status" id="grillStatus"></span>
+    </div>
+    <div class="grill-list" id="grillList"></div>
+  </section>
+
+  <!-- ============ NUMBERS ============ -->
+  <section class="view" id="view-numbers">
+    <div class="view-head">
+      <p class="kicker">Make ends meet</p>
+      <h1>The numbers.</h1>
+      <p class="lede">Unit economics and bottom-up market size. Two calculators every investor will run in their head. Run them first.</p>
+    </div>
+    <div class="numbers-grid">
+      <form class="panel" id="unitForm" autocomplete="off">
+        <h3 class="panel-title">Unit economics</h3>
+        <label>Price per sale (₹)<input name="price" type="number" min="0" placeholder="80"></label>
+        <label>Direct cost per sale (₹)<input name="cost" type="number" min="0" placeholder="55"></label>
+        <label>Sales per customer per month<input name="freq" type="number" min="0" step="0.5" placeholder="8"></label>
+        <label>Fixed costs per month (₹)<input name="fixed" type="number" min="0" placeholder="2000"></label>
+        <label>Cost to win one customer (₹)<input name="cac" type="number" min="0" placeholder="50"></label>
+        <div class="form-actions"><button type="submit" class="btn btn-gold">Run unit economics</button></div>
+        <div class="calc-out" id="unitOut"></div>
+      </form>
+      <form class="panel" id="marketForm" autocomplete="off">
+        <h3 class="panel-title">Market size, bottom-up</h3>
+        <label>People who have the problem (reachable)<input name="people" type="number" min="0" placeholder="12000"></label>
+        <label>Share you can win in year one (%)<input name="share" type="number" min="0" max="100" step="0.5" placeholder="3"></label>
+        <label>Revenue per customer per year (₹)<input name="arpu" type="number" min="0" placeholder="7680"></label>
+        <label>Cities or campuses you can reach<input name="places" type="number" min="1" placeholder="1"></label>
+        <div class="form-actions"><button type="submit" class="btn btn-gold">Size the market</button></div>
+        <div class="calc-out" id="marketOut"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ RUNWAY ============ -->
+  <section class="view" id="view-runway">
+    <div class="view-head">
+      <p class="kicker">Make ends meet</p>
+      <h1>Runway.</h1>
+      <p class="lede">The honest maths of survival: how many months you have, what moves extend them, and what your CEO thinks of the picture.</p>
+    </div>
+    <div class="runway-grid">
+      <form class="panel runway-form" id="runwayForm" autocomplete="off">
+        <label>Cash in hand (₹)
+          <input name="cash" type="number" min="0" placeholder="15000">
+        </label>
+        <label>Monthly costs (₹)
+          <input name="burn" type="number" min="0" placeholder="6000">
+        </label>
+        <label>Monthly income, if any (₹)
+          <input name="income" type="number" min="0" placeholder="0">
+        </label>
+        <label>One-time costs coming (₹)
+          <input name="onetime" type="number" min="0" placeholder="0">
+        </label>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-gold">Run the numbers</button>
+        </div>
+      </form>
+      <div class="runway-out" id="runwayOut"></div>
+    </div>
+  </section>
+
+  <!-- ============ 30-DAY PLAN ============ -->
+  <section class="view" id="view-plan">
+    <div class="view-head">
+      <p class="kicker">Operating cadence</p>
+      <h1>The next thirty days.</h1>
+      <p class="lede">A month of work, sized to your hours and stage. Week by week, with the one metric that matters.</p>
+    </div>
+    <div class="deck-toolbar">
+      <label class="inline-label">This month's one goal
+        <input id="planGoal" type="text" placeholder="e.g. get 20 people to try the MVP">
+      </label>
+      <button class="btn btn-gold" id="planBtn">Build the plan</button>
+    </div>
+    <div class="plan-out" id="planOut"></div>
+  </section>
+
+  <!-- ============ ARSENAL ============ -->
+  <section class="view" id="view-arsenal">
+    <div class="view-head">
+      <p class="kicker">Zero-budget kit</p>
+      <h1>The arsenal.</h1>
+      <p class="lede">Every tool a first-time founder needs, free tier only. Curated, not scraped. Each one earns its place.</p>
+    </div>
+    <div class="arsenal-grid" id="arsenalGrid"></div>
+  </section>
+
+
+  <!-- ============ PRIVACY ============ -->
+  <section class="view" id="view-privacy">
+    <div class="view-head">
+      <p class="kicker">Your data</p>
+      <h1>Privacy.</h1>
+      <p class="lede">Short version: your work stays on your device. There is no account, no tracking and no ads.</p>
+    </div>
+    <div class="legal">
+      <h3>What is stored</h3>
+      <p>Your venture briefing, chats, decks, plans and scores are saved in this browser (local storage) so you can come back to them. If the optional cloud sync is switched on for this site, the same data is also saved under a random anonymous ID, with no name or email attached. Clearing site data in settings removes the local copy.</p>
+      <h3>What is sent out</h3>
+      <p>When you use an AI feature, the text you typed and your venture briefing are sent to an AI text service to generate the reply. That is Pollinations by default, or the site's own AI service when it is switched on. Do not put passwords, ID numbers or other secrets into the app.</p>
+      <h3>What is not collected</h3>
+      <p>No analytics, no advertising cookies, no fingerprinting, no sign-up, no email address. Fonts load from Google Fonts.</p>
+      <h3>Speech</h3>
+      <p>The investor panel voices use your browser's built-in speech engine. The microphone is only used if you choose voice input, and the browser asks first.</p>
+      <h3>Contact</h3>
+      <p>Questions or deletion requests: use the contact link on the project's Devpost page.</p>
+    </div>
+  </section>
+
+  <!-- ============ TERMS ============ -->
+  <section class="view" id="view-terms">
+    <div class="view-head">
+      <p class="kicker">The small print</p>
+      <h1>Terms.</h1>
+      <p class="lede">Plain terms for a free tool. Using Founder Zero means you agree to them.</p>
+    </div>
+    <div class="legal">
+      <h3>Advice</h3>
+      <p>Founder Zero gives structured thinking, drafts and estimates. It is not legal, tax, financial or investment advice. Check anything that carries real money or legal risk with a qualified person.</p>
+      <h3>Your content</h3>
+      <p>Your ideas, decks and plans belong to you. You are responsible for what you enter and for how you use what is generated. AI output can be wrong or repeat common ideas, so review it before you rely on it or send it to investors.</p>
+      <h3>Availability</h3>
+      <p>The service is free and provided as is. AI features depend on third-party services and may slow down or pause. When that happens the app falls back to built-in tools, and your saved work stays available.</p>
+      <h3>Fair use</h3>
+      <p>Please do not automate requests, probe the service or use it to generate harmful content. Heavy use may be rate limited.</p>
+    </div>
+  </section>
+</main>
+
+
+<div id="toast" class="toast" role="status"></div>
+
+<script src="app.js"></script>
+<script src="features.js"></script>
+<script src="simulator.js"></script>
+<script src="tools2.js"></script>
+<script src="elevator.js"></script>
+<script src="onepager.js"></script>
+<script src="ideas.js"></script>
+<script src="deckpro.js"></script>
+</body>
+</html>
